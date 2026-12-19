@@ -1,19 +1,19 @@
 {
   "scores": [
     {
-      "accuracy": 0.21621621621621623,
+      "accuracy": 0.23684210526315788,
       "horizon_min": 5,
-      "n": 37,
-      "n_correct": 8,
+      "n": 38,
+      "n_correct": 9,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
       "strategy": "BASE_LAST",
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.2631578947368421,
+      "accuracy": 0.2564102564102564,
       "horizon_min": 15,
-      "n": 38,
+      "n": 39,
       "n_correct": 10,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -21,9 +21,9 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.18032786885245902,
+      "accuracy": 0.1774193548387097,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 11,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -31,9 +31,9 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.43243243243243246,
+      "accuracy": 0.42105263157894735,
       "horizon_min": 5,
-      "n": 37,
+      "n": 38,
       "n_correct": 16,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -41,19 +41,19 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.3157894736842105,
+      "accuracy": 0.3333333333333333,
       "horizon_min": 15,
-      "n": 38,
-      "n_correct": 12,
+      "n": 39,
+      "n_correct": 13,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
       "strategy": "MOM20",
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.45901639344262296,
+      "accuracy": 0.45161290322580644,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 28,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -61,9 +61,9 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.43243243243243246,
+      "accuracy": 0.42105263157894735,
       "horizon_min": 5,
-      "n": 37,
+      "n": 38,
       "n_correct": 16,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -71,19 +71,19 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.5263157894736842,
+      "accuracy": 0.5384615384615384,
       "horizon_min": 15,
-      "n": 38,
-      "n_correct": 20,
+      "n": 39,
+      "n_correct": 21,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
       "strategy": "MR30",
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.5573770491803278,
+      "accuracy": 0.5483870967741935,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 34,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -91,29 +91,29 @@
       "symbol": "BTC-USD"
     },
     {
-      "accuracy": 0.1891891891891892,
+      "accuracy": 0.21052631578947367,
       "horizon_min": 5,
-      "n": 37,
-      "n_correct": 7,
-      "note": "Horizons overlap: observations not independent; no winner declaration",
-      "provider": "coinbase-exchange",
-      "strategy": "BASE_LAST",
-      "symbol": "ETH-USD"
-    },
-    {
-      "accuracy": 0.18421052631578946,
-      "horizon_min": 15,
       "n": 38,
-      "n_correct": 7,
+      "n_correct": 8,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
       "strategy": "BASE_LAST",
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.19672131147540983,
+      "accuracy": 0.20512820512820512,
+      "horizon_min": 15,
+      "n": 39,
+      "n_correct": 8,
+      "note": "Horizons overlap: observations not independent; no winner declaration",
+      "provider": "coinbase-exchange",
+      "strategy": "BASE_LAST",
+      "symbol": "ETH-USD"
+    },
+    {
+      "accuracy": 0.1935483870967742,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 12,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -121,9 +121,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.5135135135135135,
+      "accuracy": 0.5,
       "horizon_min": 5,
-      "n": 37,
+      "n": 38,
       "n_correct": 19,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -131,9 +131,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.3684210526315789,
+      "accuracy": 0.358974358974359,
       "horizon_min": 15,
-      "n": 38,
+      "n": 39,
       "n_correct": 14,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -141,9 +141,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.3770491803278688,
+      "accuracy": 0.3709677419354839,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 23,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -151,9 +151,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.3783783783783784,
+      "accuracy": 0.3684210526315789,
       "horizon_min": 5,
-      "n": 37,
+      "n": 38,
       "n_correct": 14,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -161,9 +161,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.5263157894736842,
+      "accuracy": 0.5128205128205128,
       "horizon_min": 15,
-      "n": 38,
+      "n": 39,
       "n_correct": 20,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -171,9 +171,9 @@
       "symbol": "ETH-USD"
     },
     {
-      "accuracy": 0.4426229508196721,
+      "accuracy": 0.43548387096774194,
       "horizon_min": 60,
-      "n": 61,
+      "n": 62,
       "n_correct": 27,
       "note": "Horizons overlap: observations not independent; no winner declaration",
       "provider": "coinbase-exchange",
@@ -361,5 +361,5 @@
       "symbol": "ETH-USD"
     }
   ],
-  "updated_at_utc": "2026-12-18T21:05:25Z"
+  "updated_at_utc": "2026-12-19T00:26:20Z"
 }
